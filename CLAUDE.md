@@ -12,6 +12,7 @@
 ## Directory Structure
 
 ```
+currencyx/      ISO 4217 numeric codes of the currencies of the ECB euro reference rates
 gdpr/           GDPR data protection: IP anonymization, device ID masking
 gofp/           Functional programming with generics: Map, Filter, Any, Contains, Diff, Union, Intersection, Unique, Set, IndexedSet, Reduce, Reindex, Merge, Count
 gofp/setx/      Set algebra: Sum (OR) and Product (AND) condition merging with operators (In, NotIn, All, None)
